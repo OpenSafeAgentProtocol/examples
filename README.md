@@ -1,4 +1,4 @@
-# Support Agent Protocol — Runnable Agent Examples
+# Open Safe Agent Protocol — Runnable Agent Examples
 
 Copy-paste, zero-dependency runnable **agent-side** examples showing how **Microsoft Foundry**, **LangGraph / OpenAI**, **AWS Bedrock**, and **third-party SRE webhooks** become **OSAP v1.0 Level 2/3 compliant** in minutes.
 
