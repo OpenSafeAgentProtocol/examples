@@ -18,3 +18,7 @@ python ../conformance/osap_verify.py manifest 01-foundry-sre-agent/support-agent
 python ../conformance/osap_verify.py manifest 02-langgraph-incident-agent/support-agent.json --level 3
 python ../conformance/osap_verify.py manifest 03-aws-bedrock-sre-agent/support-agent.json --level 2
 ```
+
+## License
+
+[MITNC-1.0](LICENSE): MIT-style rights for everyone except Anthropic, PBC and its affiliates, as the license defines them. It is source-available and not an OSI-approved open source license. Copies that were released under Apache 2.0 before, such as version 1.3.0 of the SDKs, stay under Apache 2.0.
